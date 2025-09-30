@@ -1,0 +1,40 @@
+test_name: Easy Level Tasks
+stages:
+  # - name: test01 - this should return all employees
+  #   request:
+  #     url: http://localhost:3000/employees
+  #     method: GET
+  #   response:
+  #     status_code: 200
+  #     json:
+  #       !anylist
+  #       - id: !anyint
+  #         name: !anystr
+  #         job: !anystr
+        
+  # - name: test02 - get valid employee
+  #   request:
+  #     url: http://localhost:3000/employees/1
+  #     method: GET
+  #   response:
+  #     status_code: 200
+
+    # - name: test03 - get invalid employee
+    #   request:
+    #     url: http://localhost:3000/employees/3
+    #     method: GET
+    #   response:
+    #     status_code: 404
+    #     json:
+    #       error: Employee not found
+
+
+  - name: test04 - post employees and should fail
+    request:
+      url: P
+      method: POST
+      json:
+        name: musab
+        job: Senior Full Stack Developer
+    response:
+      status_code: 201

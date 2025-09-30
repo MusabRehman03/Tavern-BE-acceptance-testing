@@ -1,0 +1,61 @@
+test_name: medium level tasks
+stages:
+  # - name: update employee
+  #   request:
+  #     url: http://localhost:3000/employees/1
+  #     method: PUT
+  #     json:
+  #       name: Musab
+  #       job: Senior Full Stack Dev
+  #   response:
+  #     status_code: 200
+
+
+  # - name: delete employee
+  #   request:
+  #     url: http://localhost:3000/employees/1
+  #     method: DELETE
+  #   response:
+  #     status_code: 204
+
+  # - name: check after deleting the employee
+  #   request:
+  #     url: http://localhost:3000/employees/1
+  #     method: GET
+  #   response:
+  #     status_code: 404
+
+
+    # - name: post project without title
+    #   request:
+    #     url: http://localhost:3000/projects/
+    #     method: POST
+    #     json:
+    #       owner: Musabb
+    #   response:
+    #     status_code: 400
+    #     json:
+    #       error: Title and Owner required
+  
+
+      # - name: put project title
+      #   request:
+      #     url: http://localhost:3000/projects/1
+      #     method: PUT
+      #     json:
+      #       title: BE acceptance testing
+      #       owner: Musab
+      #   response:
+      #     status_code: 200
+
+  - name: check projects after updation
+    request:
+      url: http://localhost:3000/projects/
+      method: GET
+    response:
+      status_code: 200
+      json:
+        !anylist
+        - id: 1
+          title: BE acceptance testing
+          owner: Musab
